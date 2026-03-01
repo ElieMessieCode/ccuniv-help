@@ -1,6 +1,6 @@
 # ccuniv-help
 
-Community support repository for [ccuniv](https://github.com/ElieMessieCode/ccuniv) — the CLI tool that lets you use Claude Code with any AI provider.
+Community support repository for [ccuniv](https://ccuniv.onrender.com) — the CLI tool that lets you use Claude Code with any AI provider.
 
 ## How to use this repository
 
@@ -10,13 +10,13 @@ Community support repository for [ccuniv](https://github.com/ElieMessieCode/ccun
 
 ## Useful links
 
-- [FAQ](https://ccuniv.com/faq)
-- [Documentation](https://ccuniv.com/docs)
-- [Download](https://ccuniv.com/download)
+- [FAQ](https://ccuniv.onrender.com/faq)
+- [Documentation](https://ccuniv.onrender.com/docs)
+- [Download](https://ccuniv.onrender.com/download)
 
 ## Before opening an issue
 
-1. Check the [FAQ](https://ccuniv.com/faq) — your question may already be answered
+1. Check the [FAQ](https://ccuniv.onrender.com/faq) — your question may already be answered
 2. Include your ccuniv version: `ccuniv version`
 3. Include your OS and architecture
 4. For bugs, include steps to reproduce and relevant log output (`~/.ccuniv/logs/`)
